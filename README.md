@@ -27,11 +27,11 @@ I co-organize PyCon Indonesia — previously the PythonID meetup in Jakarta (201
 ⭐ Featured: [I Refuse to Let the Loop Ship My Code](https://rezhajul.io/posts/i-refuse-to-let-the-loop-ship-my-code/) — why I keep a human at the approval gate for AI-written code.
 
 <!-- BLOG-POSTS:START -->
+- [Dual-booting CrossPoint and Muse on a reTerminal Sticky](https://rezhajul.io/posts/dual-booting-crosspoint-and-muse-on-reterminal-sticky/) — Dec 16, 2026
 - [How Bluesky and the AT Protocol actually work](https://rezhajul.io/posts/how-bluesky-and-atproto-work/) — Dec 12, 2026
 - [How ActivityPub actually works](https://rezhajul.io/posts/how-activitypub-actually-works/) — Dec 06, 2026
 - [A Faster Cache Made My App Slower](https://rezhajul.io/posts/a-faster-cache-made-my-app-slower/) — Nov 29, 2026
 - [Why I Am Building NextFrame](https://rezhajul.io/posts/why-i-am-building-nextframe/) — Nov 28, 2026
-- [I built my own country blocking instead of paying for Wordfence Premium](https://rezhajul.io/posts/country-blocking-without-wordfence-premium/) — Nov 26, 2026
 <!-- BLOG-POSTS:END -->
 
 ## 🌍 Open-source contributions
