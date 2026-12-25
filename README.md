@@ -40,7 +40,6 @@ Latest merged PRs to projects outside my own.
 
 <!-- CONTRIBUTIONS:START -->
 - [SenCha930511/omp-antigravity-acp-provider#110](https://github.com/SenCha930511/omp-antigravity-acp-provider/pull/110) — fix: yield ask immediately so its host form takes focus (Dec 22, 2026)
-- [luqman-v1/9router-go#822](https://github.com/luqman-v1/9router-go/pull/822) — fix(commandcode): parity with upstream CLI 1.88.0 identity, tool-call finish reasons, real usage (Oct 31, 2026)
 <!-- CONTRIBUTIONS:END -->
 
 ## 🛠️ Tech stack
